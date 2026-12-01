@@ -1,9 +1,10 @@
 <h1>DRAF DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
 Disusun Oleh:
+<table>
 <p>● Nama Siswa: Naswa Nuraini</p>
 <p>● Kelas / Jurusan: XI RPL 1</p>
-● Mata Pelajaran: Konsentrasi Keahlian RPL (PKK)
-● Tanggal Penyelesaian: 16 November 2026
+<p>● Mata Pelajaran: Konsentrasi Keahlian RPL (PKK)</p>
+<p>● Tanggal Penyelesaian: 16 November 2026</p>
 A. Identitas Produk Perangkat Lunak
 1. Nama Aplikasi / Software: KasirKu
 2. Kategori Produk: Aplikasi Kasir 3. Deskripsi Singkat Fungsi Aplikasi:
@@ -28,3 +29,4 @@ sembari memegang kebab dan dikelilingi oleh teks Republic Kebab Premium.
 <img src=""
 ○ Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa
 dengan nama atau logo yang membingungkan konsumen.
+</table>
