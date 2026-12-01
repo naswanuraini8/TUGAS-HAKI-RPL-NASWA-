@@ -4,7 +4,7 @@ Disusun Oleh:<br>
 ● Nama Siswa: Naswa Nuraini<br>
 ● Kelas / Jurusan: XI RPL 1<br>
 ● Mata Pelajaran: Konsentrasi Keahlian RPL (PKK)<br>
-● Tanggal Penyelesaian: 16 November 2026<br>
+● Tanggal Penyelesaian: 16 November 2026<br></p>
 <p>A. Identitas Produk Perangkat Lunak
 1. Nama Aplikasi / Software: KasirKu
 2. Kategori Produk: Aplikasi Kasir 3. Deskripsi Singkat Fungsi Aplikasi:
