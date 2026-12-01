@@ -1,7 +1,7 @@
-DRAF DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL
+<h1>DRAF DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
 Disusun Oleh:
-● Nama Siswa: Naswa Nuraini
-● Kelas / Jurusan: XI RPL 1
+<p>● Nama Siswa: Naswa Nuraini</p>
+<p>● Kelas / Jurusan: XI RPL 1</p>
 ● Mata Pelajaran: Konsentrasi Keahlian RPL (PKK)
 ● Tanggal Penyelesaian: 16 November 2026
 A. Identitas Produk Perangkat Lunak
