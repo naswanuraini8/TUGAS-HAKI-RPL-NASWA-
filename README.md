@@ -1,5 +1,5 @@
 <h1>DRAF DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
-Disusun Oleh:
+Disusun Oleh:<br>
 <table>
 ● Nama Siswa: Naswa Nuraini<br>
 ● Kelas / Jurusan: XI RPL 1<br>
