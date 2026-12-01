@@ -10,7 +10,7 @@ Disusun Oleh:<br>
 2. Kategori Produk: Aplikasi Kasir 3. Deskripsi Singkat Fungsi Aplikasi:
 Aplikasi KasirKu dirancang untuk memudahkan kasir dalam mengelola data penjualan
 harian. Aplikasi ini berfungsi untuk memproses pesanan, memantau laporan penjualan,
-dan bisa melihat Riwayat transaksi sebelumnya.
+dan bisa melihat Riwayat transaksi sebelumnya.</p>
  
 B. Analisis Perlindungan HAKI Produk
 1. Hak Cipta (Copyright):
