@@ -13,7 +13,7 @@ Aplikasi KasirKu dirancang untuk memudahkan kasir dalam mengelola data penjualan
 harian. Aplikasi ini berfungsi untuk memproses pesanan, memantau laporan penjualan,
 dan bisa melihat Riwayat transaksi sebelumnya.</p>
  
-B. Analisis Perlindungan HAKI Produk
+<p>B. Analisis Perlindungan HAKI Produk<br>
 1. Hak Cipta (Copyright):
 0 Objek Yang Dilindungi:
 ■ Kode Sumber (Source Code) Flutter/Dart untuk antarmuka pengguna
