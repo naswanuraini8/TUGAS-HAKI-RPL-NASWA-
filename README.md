@@ -30,5 +30,6 @@ sembari memegang kebab dan dikelilingi oleh teks Republic Kebab Premium.
 <p align="center">
 <img src="foto-logo.jpeg" width="350">
 </p>
+<br>
 ○ Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa
 dengan nama atau logo yang membingungkan konsumen.
