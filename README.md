@@ -1,10 +1,4 @@
 <h1>DRAF DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
-Disusun Oleh:<br>
-
-● Nama Siswa: Naswa Nuraini<br>
-● Kelas / Jurusan: XI RPL 1<br>
-● Mata Pelajaran: Konsentrasi Keahlian RPL (PKK)<br>
-● Tanggal Penyelesaian: 16 November 2026<br></p>
 A. Identitas Produk Perangkat Lunak<br>
 1. Nama Aplikasi / Software: KasirKu<br>
 2. Kategori Produk: Aplikasi Kasir <br>
