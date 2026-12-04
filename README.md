@@ -1,5 +1,6 @@
 <h1>DRAF DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
-A. Identitas Produk Perangkat Lunak<br>
+A. Identitas Produk Perangkat Lunak
+
 1. Nama Aplikasi / Software: KasirKu<br>
 2. Kategori Produk: Aplikasi Kasir <br>
 3. Deskripsi Singkat Fungsi Aplikasi:<br>
