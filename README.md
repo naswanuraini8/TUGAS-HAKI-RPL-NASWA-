@@ -27,6 +27,7 @@ undang-undang.
 0 Nama Brand: KasirKu
 ○ Logo & Elemen Visual: Logo ikon berbentuk bendera dengan tangan mengepal
 sembari memegang kebab dan dikelilingi oleh teks Republic Kebab Premium.
+<p style="text-align: center;">
 <img src="foto logo.jpeg">
 ○ Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa
 dengan nama atau logo yang membingungkan konsumen.
